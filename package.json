@@ -21,7 +21,7 @@
     "@types/react-syntax-highlighter": "^15.5.13",
     "bcryptjs": "^3.0.2",
     "next": "15.3.4",
-    "next-auth": "^4.24.11",
+    "next-auth": "^4.24.12",
     "pg": "^8.16.2",
     "prettier": "^3.6.1",
     "react": "^19.0.0",
