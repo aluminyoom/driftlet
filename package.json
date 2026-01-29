@@ -20,7 +20,7 @@
     "@fengkx/react-syntax-highlighter": "^15.6.1",
     "@types/react-syntax-highlighter": "^15.5.13",
     "bcryptjs": "^3.0.2",
-    "next": "15.3.4",
+    "next": "16.1.5",
     "next-auth": "^4.24.11",
     "pg": "^8.16.2",
     "prettier": "^3.6.1",
