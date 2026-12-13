@@ -4,6 +4,9 @@ a minimalist, modern, and performant blogging and portfolio platform.
 
 [live demo](https://ryanaque.com) • [driftlet.xyz](https://driftlet.xyz)
 
+> [!CAUTION]
+> driftlet has been discontinued. it is **highly recommended** you use [hibi instead, the successor of driftlet](https://github.com/schmayterling/hibi).
+
 > [!NOTE]
 > we don't have documentation yet, you will be rick rolled if you click on the documentation in the website.
 
